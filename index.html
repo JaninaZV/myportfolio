@@ -1049,6 +1049,16 @@
       line-height: 1.4;
       margin-top: 0.15rem;
     }
+    .wm-stat-art {
+      width: 100%;
+      height: 36px;
+      margin: 0.15rem 0 0;
+    }
+    .wm-stat-art svg {
+      width: 100%;
+      height: 36px;
+      display: block;
+    }
     .wm-stat-caption {
       font-family: var(--font-mono);
       font-size: 0.62rem;
@@ -1272,14 +1282,37 @@
                 <span class="wm-stat-val" data-target="850">0</span>
                 <span class="wm-stat-unit">mL WWL</span>
                 <span class="wm-stat-lbl">WATER</span>
+                <div class="wm-stat-art" role="img" aria-label="About three and a half cups of water">
+                  <svg viewBox="0 0 120 52" aria-hidden="true">
+                    <g fill="none" stroke="#e8a4b8" stroke-width="1.6">
+                      <path d="M10 8 h18 v28 a9 9 0 0 1 -18 0 z"/>
+                      <path d="M36 8 h18 v28 a9 9 0 0 1 -18 0 z"/>
+                      <path d="M62 8 h18 v28 a9 9 0 0 1 -18 0 z"/>
+                      <path d="M88 8 h18 v28 a9 9 0 0 1 -18 0 z"/>
+                    </g>
+                    <path d="M12 16 h14 v20 a7 7 0 0 1 -14 0 z" fill="#7eb6d9"/>
+                    <path d="M38 16 h14 v20 a7 7 0 0 1 -14 0 z" fill="#7eb6d9"/>
+                    <path d="M64 16 h14 v20 a7 7 0 0 1 -14 0 z" fill="#7eb6d9"/>
+                    <path d="M90 26 h14 v10 a7 7 0 0 1 -14 0 z" fill="#7eb6d9"/>
+                  </svg>
+                </div>
                 <span class="wm-stat-src">stress-weighted</span>
-                <span class="wm-stat-compare">primary KPI · v0.3</span>
+                <span class="wm-stat-compare">about 3½ cups of water</span>
               </div>
               <div class="wm-stat">
                 <span class="wm-stat-icon">⚡</span>
                 <span class="wm-stat-val" data-target="0.4">0</span>
                 <span class="wm-stat-unit">kWh</span>
                 <span class="wm-stat-lbl">ENERGY</span>
+                <div class="wm-stat-art" role="img" aria-label="Enough electricity to charge a phone about 30 times">
+                  <svg viewBox="0 0 120 52" aria-hidden="true">
+                    <rect x="48" y="4" width="24" height="44" rx="4" fill="none" stroke="#e8a4b8" stroke-width="1.6"/>
+                    <rect x="52" y="10" width="16" height="30" rx="1" fill="#1d3328"/>
+                    <rect x="52" y="26" width="16" height="14" fill="#8fbf7a"/>
+                    <rect x="56" y="1" width="8" height="3" rx="1" fill="#e8a4b8"/>
+                    <path d="M58 26 l5 -7 h-3 l3 -7" fill="none" stroke="#c9a87c" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                </div>
                 <span class="wm-stat-src">hardware read</span>
                 <span class="wm-stat-compare">≈ charging your phone 30×</span>
               </div>
@@ -1288,8 +1321,18 @@
                 <span class="wm-stat-val" data-target="180">0</span>
                 <span class="wm-stat-unit">g CO₂e</span>
                 <span class="wm-stat-lbl">CARBON</span>
+                <div class="wm-stat-art" role="img" aria-label="About the carbon from driving a car half a mile">
+                  <svg viewBox="0 0 120 52" aria-hidden="true">
+                    <path d="M8 38 H112" stroke="#6b3a5a" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M18 38 H46" stroke="#c9a87c" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M28 32 h28 l8 -10 h16 l6 10 h8 v8 H28 z" fill="#9e3d5c" stroke="#e8a4b8" stroke-width="1.2"/>
+                    <circle cx="40" cy="40" r="3.5" fill="#161018" stroke="#f5ebe0" stroke-width="1.2"/>
+                    <circle cx="78" cy="40" r="3.5" fill="#161018" stroke="#f5ebe0" stroke-width="1.2"/>
+                    <circle cx="100" cy="18" r="6" fill="none" stroke="#b09aa8" stroke-width="1.2"/>
+                  </svg>
+                </div>
                 <span class="wm-stat-src">grid model</span>
-                <span class="wm-stat-compare">tradeoff context</span>
+                <span class="wm-stat-compare">about half a mile of driving</span>
               </div>
             </div>
             <p class="wm-stat-caption">illustrative run · 60s inference · us-east-1 · grade C · modeled constants</p>
@@ -1813,6 +1856,7 @@
     }
 
     document.getElementById("year").textContent = new Date().getFullYear();
+
   </script>
 </body>
 </html>
